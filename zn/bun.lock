@@ -1,0 +1,34 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "chat",
+      "dependencies": {
+        "@zeronative/core": "0.1.0",
+        "@zeronative/ui": "0.1.0",
+      },
+      "devDependencies": {
+        "@zeronative/cli": "0.1.0",
+        "typescript": "5.9.3",
+      },
+    },
+  },
+  "packages": {
+    "@zeronative/cli": ["@zeronative/cli@0.1.0", "", { "dependencies": { "@zeronative/compiler": "0.1.0", "fflate": "0.8.2", "hermes-compiler": "260318099.0.5" }, "bin": { "zn": "zn.ts" } }, "sha512-v9EUGfeFh9ZPTiIe3hepMYPF6Bx3XMyx9NQM1U1/fzwirVLqO4C2EX6BvpAiyc0L2KUIvmhtc2NlrmQaVPZEyw=="],
+
+    "@zeronative/compiler": ["@zeronative/compiler@0.1.0", "", { "dependencies": { "@zeronative/core": "0.1.0", "@zeronative/template": "0.1.0", "typescript": "5.9.3" } }, "sha512-ndMHa79+7uaEkRhZrdx53RdstKvGmPQH7M4ArMwHSd9F3KoeHItMEdelmcONHXjKGaRYBCL5jsOd2EhVO5I1vw=="],
+
+    "@zeronative/core": ["@zeronative/core@0.1.0", "", {}, "sha512-Mhy6nQyvWpwLjcXKW/XeVziPamh4VOaKB0E5Har1MjawBrW+9j2Q/2nbmj8RZtYbWo2hUttxFe4Aq681UbFXTw=="],
+
+    "@zeronative/template": ["@zeronative/template@0.1.0", "", { "dependencies": { "@zeronative/core": "0.1.0" } }, "sha512-WWFbNmHJ70b8JIW2Wqq8av6O8btFWBTjn+C/Q9deRPqlus/+PzGVnRsqNdTxwQtcW+GXxVmesAxKKph7cvt5Pg=="],
+
+    "@zeronative/ui": ["@zeronative/ui@0.1.0", "", {}, "sha512-aXeZKDC4ORJeaNOmjMf6SRlWD66UQS9forGPM/MTT22dPD1SKxQ3QstBV4RCJrroMX0dKfja77h+FGJ1L5+IQw=="],
+
+    "fflate": ["fflate@0.8.2", "", {}, "sha512-cPJU47OaAoCbg0pBvzsgpTPhmhqI5eJjh/JIu8tPj5q+T7iLvW/JAYUqmE7KOB4R1ZyEhzBaIQpQpardBF5z8A=="],
+
+    "hermes-compiler": ["hermes-compiler@260318099.0.5", "", {}, "sha512-4Gze+pGTGTUBRmnv6LtdOMo6ZzMMh3hEkvDiWzvuNL5LM0EO5YGhr8xh3fRjFaEqReUwEGjJGcGgEPFe9+E6Gw=="],
+
+    "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
+  }
+}

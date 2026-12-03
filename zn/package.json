@@ -1,0 +1,21 @@
+{
+  "name": "chat",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "app:js": "zn build app --name chat --assets android/app/src/main/assets",
+    "app:js:ios": "zn build app --name chat --assets ios/bundle",
+    "android": "bun run app:js && cd android && ./gradlew :app:installDebug",
+    "ios": "bun run tools/ios.ts",
+    "dev": "zn dev app --name chat",
+    "typecheck": "tsc -p app"
+  },
+  "dependencies": {
+    "@zeronative/core": "0.1.0",
+    "@zeronative/ui": "0.1.0"
+  },
+  "devDependencies": {
+    "@zeronative/cli": "0.1.0",
+    "typescript": "5.9.3"
+  }
+}
